@@ -2,7 +2,7 @@
 #
 # Formula for a tap repository (Formula/gitpoulpi.rb of a `homebrew-gitpoulpi` repo, installed with
 # `brew install <owner>/gitpoulpi/gitpoulpi`). It installs the official release archives, no compilation.
-# Replace 1.4.1 and the @SHA256_...@ values (first field of each archive's .sha256), then
+# Replace 1.4.2 and the @SHA256_...@ values (first field of each archive's .sha256), then
 # `brew install --build-from-source ./gitpoulpi.rb` and `brew test gitpoulpi`.
 #
 # A formula download is not quarantined, so Gatekeeper does not block the unsigned binaries. The programs go
@@ -12,28 +12,28 @@
 class Gitpoulpi < Formula
   desc "Git client for the terminal with a clickable commit graph, a CLI and an MCP server"
   homepage "https://github.com/Poulpi-Lab/GitPoulpi"
-  version "1.4.1"
+  version "1.4.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v#{version}/gitpoulpi-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "1bb7277ad7914ac0d9804ce927d4659a023c4bfbeb93e07754d87aaf29cfb131"
+      sha256 "b3ac6fefd3f4fd4d1a06cdfbe5c83a3de905c1128f38cc6f8ba1b6fe2abb002f"
     end
     on_intel do
       url "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v#{version}/gitpoulpi-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "7fca22882a83c24afcbd60b024a714dd8e316ae1b369f161757089ff87c6d28b"
+      sha256 "45f4b87728d621e5fecfc506884a1198eab967f68a2fa8e990c3b1ad4ad1ef77"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v#{version}/gitpoulpi-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4cd8bd2fa0a0aee0db69ff902dcc94622d7a49da25a1df13432131506445836b"
+      sha256 "5f0d46ee0d3b3b0f7d9adfcc8a6cd51d620df4a8ea134861bbee30eb911ee921"
     end
     on_arm do
       url "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v#{version}/gitpoulpi-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "402654edbb53e37be3fd01ab94759c0def1d0e54533847cccfbb4148eec0cc78"
+      sha256 "b7aec87c845d58d642239ccd53ff63d3ebe42b24951480cd13b7e45ab7e68f3c"
     end
   end
 
