@@ -2,7 +2,7 @@
 #
 # Cask for the same tap repository (Casks/gitpoulpi-desktop.rb of the `homebrew-gitpoulpi` repo, installed with
 # `brew install --cask <owner>/gitpoulpi/gitpoulpi-desktop`). macOS only: it installs the release's
-# "GitPoulpi Desktop.app" bundle. Replace 1.8.1 and the @SHA256_...@ values (first field of each desktop
+# "GitPoulpi Desktop.app" bundle. Replace 1.9.0 and the @SHA256_...@ values (first field of each desktop
 # archive's .sha256), then `brew install --cask ./gitpoulpi-desktop.rb` and open the app.
 #
 # The app is not signed with a Developer ID: a cask download is quarantined, so postflight clears the
@@ -14,9 +14,9 @@
 cask "gitpoulpi-desktop" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.8.1"
-  sha256 arm:   "1f12506b77639c80aafacf635845ea90bb12dd860311dd8c5a5958c6186e7264",
-         intel: "e77a8ba6321275b2004f83b4614d722095c6f08b8d6f2cfcabdc6e06220491da"
+  version "1.9.0"
+  sha256 arm:   "aa240b6311c9dcee3727d0dd9b7a144b0b717e36690f01fa9b29a239d9354071",
+         intel: "88ce476699a7a4a7205957f725d35fb42b96479fc500b0ee712786eebded45af"
 
   url "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v#{version}/gitpoulpi-desktop-#{version}-#{arch}-apple-darwin.tar.gz"
   name "GitPoulpi Desktop"
